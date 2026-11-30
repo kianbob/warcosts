@@ -11,7 +11,7 @@ import IranWarBanner from '@/components/IranWarBanner'
 
 export const metadata: Metadata = {
   title: 'US Military Spending & Cost of War Tracker | WarCosts',
-  description: 'Track $11.3 trillion spent on 469 US military interventions. Iran War 2026: Day 269 — War costs $48.3B. Pentagon scrubs deaths from casualty website. Blockade extended to ship-to-ship transfers. Iran oil revenue heading to zero. 7 ship attacks in one week. Trump: next move may wait until 2027. 23 US KIA, 865+ wounded, ~9,500+ killed. $48B+ military, $155B+ total. 269 days, no congressional vote.',
+  description: 'Track $11.3 trillion spent on 469 US military interventions. Iran War 2026: Day 276 — Iran drone kills 2 Italians in Kuwait. CENTCOM destroys mine-laying vessel in Hormuz. Pakistan deploys troops to Saudi Arabia. Talks stalled. Iran rial hits 3M/$1. Oil first monthly drop since June. 23 US KIA, 865+ wounded, ~9,500+ killed. $48B+ military, $155B+ total. 276 days, no congressional vote.',
   openGraph: {
     title: 'US War Cost Tracker - $11.3 Trillion Spent on 469 Military Interventions',
     description: 'The US spends $28,095/second on defense. 229 years at war out of 249. Track every dollar, every life, every conflict with free interactive data.',
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
 
 const IRAN_BREAKING = {
   day: 262,
-  headline: '⚠️ Day 269 - WAR COSTS $48.3B — Pentagon scrubs deaths from casualty website — Blockade extended to ship-to-ship transfers — Iran oil revenue heading to ZERO — 7 ship attacks in one week — 4 Bahrain attacks — Trump: next move may wait until 2027 — $48B+ military, $155B+ total - 23 US KIA, 865+ wounded - ~9,500+ killed - 269 DAYS, NO CONGRESSIONAL VOTE',
+  headline: '⚠️ Day 276 - IRAN KILLS 2 ITALIANS IN KUWAIT — CENTCOM destroys mine-laying vessel in Hormuz — Pakistan deploys troops to Saudi Arabia — Talks stalled — Iran rial hits 3M/$1 — Oil first monthly drop since June — $48B+ military, $155B+ total - 23 US KIA, 865+ wounded - ~9,500+ killed - 276 DAYS, NO CONGRESSIONAL VOTE',
   stats: [
     { value: '$150B+', label: 'Total Cost (independent)' },
     { value: '23 KIA', label: 'US Deaths (865 wounded)' },
@@ -108,7 +108,7 @@ export default function HomePage() {
             </div>
             <div className="grid md:grid-cols-4 gap-3 mb-6">
               {[
-                { time: 'Day 269', text: 'WAR COSTS $48.3B — PENTAGON SCRUBS DEATHS FROM WEBSITE — IRAN OIL REVENUE HEADING TO ZERO: Pentagon tells Senate war cost $48.3B (AP). The Atlantic: 4 deaths and dozens of injuries DISAPPEARED from Pentagon casualty website. Blockade extended to ship-to-ship transfers. Kpler: Iran oil revenue could hit zero by mid-Dec. 7 ship attacks in 1 week. Iran attacks Bahrain 4 times. Navy fired expired Tomahawks. Qatari mediators in Tehran. Trump: next move may wait until 2027. IEA: 2.8B barrels lost — largest supply disruption in history. 23 US KIA, 865+ wounded. ~9,500+ killed. $48B+ military, $155B+ total. 269 days, no congressional vote.', link: '/analysis/iran-2026' },
+                { time: 'Day 276', text: 'IRAN KILLS 2 ITALIANS IN KUWAIT — MINE-LAYING VESSEL DESTROYED — PAKISTAN DEPLOYS TO SAUDI: Iranian drone kills 2 Italian technicians in Kuwait. CENTCOM destroys IRGC unmanned vessel laying sea mines in Hormuz. Pakistan deploys troops to Saudi Arabia. Talks stalled — Araghchi: "no new development." Iran rial hits record 3M/$1. Oil first monthly drop since June. Tehran daily power cuts. 23 US KIA, 865+ wounded. ~9,500+ killed. $48B+ military, $155B+ total. 276 days, no congressional vote.', link: '/analysis/iran-2026' },
                 { time: 'Day 262', text: '3 CARRIER STRIKE GROUPS — FIRST SINCE IRAQ WAR: USS Theodore Roosevelt arrives — 3 carriers in Middle East. Iran attacks Bahrain again. US strikes Bandar Lengeh and Sirik. 6+ tankers on fire in Hormuz. Trump rejects deal. Vance sidelined. Iran\'s Assembly of Experts urges NPT withdrawal. $47B+ military. 23 US KIA, 865+ wounded. ~9,500+ killed.', link: '/analysis/iran-2026' },
                 { time: 'Day 255', text: '$8B DEAL ON TRUMP\'S DESK — OIL CRASHES TO $94 — CABINET OPPOSES: Qatar PM at White House with Iranian proposal: Iran reopens Hormuz, US lifts blockade + releases $8B frozen funds. Iran signed off (Israel Hayom). Rubio, Bessent, Lutnick, Hegseth all oppose. Oil crashes to $94/bbl — steepest weekly fall since COVID (16%). Task Force Iron Gate extends blockade to land borders. US death toll rises to 23. Trump: strikes "highly unlikely." 23 US KIA, 865+ wounded. ~9,500+ killed. $47B+ military. 255 days, no congressional vote.', link: '/analysis/iran-2026' },
                 { time: 'Day 249-250', text: 'MIDTERMS WIPEOUT — DEMS WIN CONGRESS: Democrats win both House and Senate (AP/BBC). Vance: "obvious" reason is Iran war. Trump acknowledges. 2 US airmen dead — total 23. Pentagon cost: $47B. Moody\'s: households paid $2,000 each. Same day: US strikes Qeshm Island. Voters punished the party that started a war without asking Congress.', link: '/analysis/iran-2026' },
