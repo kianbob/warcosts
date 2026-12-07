@@ -11,7 +11,7 @@ import IranWarBanner from '@/components/IranWarBanner'
 
 export const metadata: Metadata = {
   title: 'US Military Spending & Cost of War Tracker | WarCosts',
-  description: 'Track $11.3 trillion spent on 469 US military interventions. Iran War 2026: Day 276 — Iran drone kills 2 Italians in Kuwait. CENTCOM destroys mine-laying vessel in Hormuz. Pakistan deploys troops to Saudi Arabia. Talks stalled. Iran rial hits 3M/$1. Oil first monthly drop since June. 23 US KIA, 865+ wounded, ~9,500+ killed. $48B+ military, $155B+ total. 276 days, no congressional vote.',
+  description: 'Track $11.3 trillion spent on 469 US military interventions. Iran War 2026: Day 283 — F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded, 81 aircraft lost, ~9,500+ killed. $48B+ military, $155B+ total. 283 days, no congressional vote.',
   openGraph: {
     title: 'US War Cost Tracker - $11.3 Trillion Spent on 469 Military Interventions',
     description: 'The US spends $28,095/second on defense. 229 years at war out of 249. Track every dollar, every life, every conflict with free interactive data.',
@@ -27,15 +27,15 @@ export const metadata: Metadata = {
 }
 
 const IRAN_BREAKING = {
-  day: 262,
-  headline: '⚠️ Day 276 - IRAN KILLS 2 ITALIANS IN KUWAIT — CENTCOM destroys mine-laying vessel in Hormuz — Pakistan deploys troops to Saudi Arabia — Talks stalled — Iran rial hits 3M/$1 — Oil first monthly drop since June — $48B+ military, $155B+ total - 23 US KIA, 865+ wounded - ~9,500+ killed - 276 DAYS, NO CONGRESSIONAL VOTE',
+  day: 283,
+  headline: '⚠️ Day 283 - F-16 DOWN NEAR HORMUZ — UN: war a "miscalculation" — Pezeshkian: "ready for dialogue" — Hezbollah REJECTS disarmament — 81 aircraft lost — Oil drops to $92 — $48B+ military, $155B+ total - 23 US KIA, 867 wounded - ~9,500+ killed - 283 DAYS, NO CONGRESSIONAL VOTE',
   stats: [
-    { value: '$150B+', label: 'Total Cost (independent)' },
-    { value: '23 KIA', label: 'US Deaths (865 wounded)' },
+    { value: '$155B+', label: 'Total Cost (independent)' },
+    { value: '23 KIA', label: 'US Deaths (867 wounded)' },
     { value: '3,684+', label: 'Iran Deaths (HRANA)' },
-    { value: '4,383+', label: 'Killed in Lebanon' },
+    { value: '4,390+', label: 'Killed in Lebanon' },
     { value: '$4.29/gal', label: 'Gas (up from $2.98)' },
-    { value: '~$95-96', label: 'Brent Crude ($/bbl)' },
+    { value: '~$92-94', label: 'Brent Crude ($/bbl)' },
   ]
 }
 

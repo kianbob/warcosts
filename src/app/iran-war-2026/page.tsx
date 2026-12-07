@@ -7,9 +7,9 @@ import BackToTop from '@/components/BackToTop'
 import IranWarDashboard from '@/components/IranWarDashboard'
 
 export const metadata: Metadata = {
-  title: 'Iran War 2026 — Day 276, $155B+, Iran Kills 2 Italians in Kuwait, Talks Stalled | WarCosts',
+  title: 'Iran War 2026 — Day 283, $155B+, F-16 Down Near Hormuz, Hezbollah Rejects Disarmament | WarCosts',
   description:
-    'Complete record of the 2026 Iran war (Operation Epic Fury). 276 days — Iran drone kills 2 Italians in Kuwait. CENTCOM destroys mine-laying vessel. Pakistan deploys to Saudi Arabia. Talks stalled. Iran rial hits 3M/$1. Oil first monthly drop since June. 23 US KIA, 865+ wounded. $48B+ military, $155B+ total. ~9,500+ killed. No congressional vote.',
+    'Complete record of the 2026 Iran war (Operation Epic Fury). 283 days — F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded, 81 aircraft lost. $48B+ military, $155B+ total. ~9,500+ killed. No congressional vote.',
   alternates: { canonical: 'https://www.warcosts.org/iran-war-2026' },
   keywords: [
     'Iran war 2026',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     'Iran war live',
   ],
   openGraph: {
-    title: 'Iran War 2026 — Day 276, $155B+, Iran Kills 2 Italians in Kuwait, Talks Stalled | WarCosts',
-    description: 'Complete record of the 2026 Iran war. 276 days. Iran drone kills 2 Italians in Kuwait. CENTCOM destroys mine-laying vessel. Pakistan deploys to Saudi. Talks stalled. 23 US KIA, 865+ wounded. $155B+ total cost.',
+    title: 'Iran War 2026 — Day 283, $155B+, F-16 Down Near Hormuz, Hezbollah Rejects Disarmament | WarCosts',
+    description: 'Complete record of the 2026 Iran war. 283 days. F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded. $155B+ total cost.',
     url: 'https://www.warcosts.org/iran-war-2026',
     type: 'article',
   },
@@ -36,7 +36,7 @@ const jsonLd = {
   description: 'Live dashboard tracking the US war on Iran. Cost, casualties, timeline, and analysis.',
   url: 'https://www.warcosts.org/iran-war-2026',
   datePublished: '2026-02-28',
-  dateModified: '2026-11-16',
+  dateModified: '2026-12-07',
   publisher: { '@type': 'Organization', name: 'WarCosts', url: 'https://www.warcosts.org' },
 }
 
