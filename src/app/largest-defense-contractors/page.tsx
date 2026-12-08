@@ -192,6 +192,8 @@ export default function LargestDefenseContractors() {
           </p>
         </div>
 
+        <p className="text-stone-600 mt-8 mb-4">See <a href="https://americanfactbook.org/spending/rankings/defense-contractors-by-obligations">the largest defense contractors by federal obligations, from USAspending</a>.</p>
+
         {/* Revolving door */}
         <h2 className="font-[family-name:var(--font-heading)] text-2xl font-bold text-stone-900 mt-12 mb-6">
           The Revolving Door

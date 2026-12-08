@@ -234,6 +234,7 @@ export default function StatesIndexPage() {
 
       <div className="mt-10 text-stone-500 text-sm">
         <p>Data sources: Department of Defense, Bureau of Economic Analysis, Defense Manpower Data Center. Spending figures in billions USD.</p>
+        <p className="mt-2">See <a href="https://americanfactbook.org/spending/rankings/states-by-defense-share">each state's share of federal money that is defense</a>.</p>
       </div>
 
       {/* The Political Economy of Defense */}

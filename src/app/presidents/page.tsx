@@ -302,6 +302,8 @@ export default function PresidentsPage() {
           <a href="/analysis/presidents-war-record" className="inline-block bg-red-700 hover:bg-red-800 text-white px-6 py-2 rounded-lg font-medium transition">Read the Full Analysis →</a>
         </div>
 
+        <p className="text-stone-500 my-6">See <a href="https://americanfactbook.org/defense/how-many-us-military-deaths-by-president">U.S. military deaths recorded during each presidential term since 2001</a>.</p>
+
         <blockquote className="border-l-4 border-red-800 pl-4 italic text-stone-400 my-8">
           &ldquo;The executive has no right, in any case, to decide the question, whether there is or is not
           cause for declaring war.&rdquo;

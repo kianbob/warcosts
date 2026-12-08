@@ -440,6 +440,8 @@ export default function USWarsListPage() {
         })}
       </div>
 
+      <p className="text-sm text-stone-600 my-6 max-w-3xl mx-auto">See <a href="https://americanfactbook.org/defense/analysis/defense-deaths-by-operation">U.S. military deaths in each named operation since 2001</a>.</p>
+
       <div className="prose max-w-3xl mx-auto my-12 text-stone-600">
         <h2 className="font-[family-name:var(--font-heading)]">The Pattern</h2>
         <p>

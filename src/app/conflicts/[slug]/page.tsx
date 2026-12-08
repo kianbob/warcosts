@@ -1140,6 +1140,20 @@ export default async function ConflictPage({ params }: { params: Promise<{ slug:
         </div>
       )}
 
+      {/* American Factbook conflict links */}
+      {slug === 'afghanistan' && (
+        <p className="text-sm text-stone-600 mb-4">See <a href="https://americanfactbook.org/defense/conflict/operation-enduring-freedom">the official casualty record for Operation Enduring Freedom</a> at American Factbook.</p>
+      )}
+      {slug === 'iraq-war' && (
+        <p className="text-sm text-stone-600 mb-4">See <a href="https://americanfactbook.org/defense/conflict/operation-iraqi-freedom">the official casualty record for Operation Iraqi Freedom</a> at American Factbook.</p>
+      )}
+      {slug === 'isis-iraq-syria' && (
+        <p className="text-sm text-stone-600 mb-4">See <a href="https://americanfactbook.org/defense/conflict/operation-inherent-resolve">the official casualty record for Operation Inherent Resolve</a> at American Factbook.</p>
+      )}
+      {slug === 'iran-2026' && (
+        <p className="text-sm text-stone-600 mb-4">See <a href="https://americanfactbook.org/defense/conflict/operation-epic-fury">the official casualty record for Operation Epic Fury</a> at American Factbook.</p>
+      )}
+
       {/* Data Sources */}
       {c.sources && Object.keys(c.sources).length > 0 && (
         <div className="mb-8">

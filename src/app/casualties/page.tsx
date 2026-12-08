@@ -380,6 +380,7 @@ export default function CasualtiesPage() {
       {/* Data Sources */}
       <div className="mt-12 bg-stone-50 rounded-lg p-6 border">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-bold mb-3">Data Sources</h2>
+        <p className="text-sm text-stone-600 mb-3">See <a href="https://americanfactbook.org/defense">the Defense Department's official casualty record, by operation</a> at American Factbook.</p>
         <ul className="space-y-1 text-sm text-stone-600">
           <li>• Department of Defense — Defense Casualty Analysis System (DCAS)</li>
           <li>• Brown University Costs of War Project — civilian and combatant casualty estimates</li>

@@ -527,6 +527,8 @@ export default function USMilitarySpendingPage() {
         <p className="text-stone-500 text-xs mt-2">Source: OpenSecrets, Project On Government Oversight (POGO)</p>
       </div>
 
+      <p className="text-sm text-stone-600 my-6 max-w-3xl mx-auto">See <a href="https://americanfactbook.org/defense/analysis/what-the-military-costs">two official figures for what the military costs, and what each one covers</a> at American Factbook.</p>
+
       <div className="prose max-w-3xl mx-auto my-12 text-stone-600">
         <p>
           The &ldquo;revolving door&rdquo; between the Pentagon and defense contractors is the engine of this
