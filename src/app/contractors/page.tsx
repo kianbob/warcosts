@@ -381,6 +381,7 @@ export default function ContractorsPage() {
       <div className="mt-12 bg-stone-50 rounded-lg p-6 border">
         <h2 className="font-[family-name:var(--font-heading)] text-lg font-bold mb-3">Data Sources</h2>
         <ul className="space-y-1 text-sm text-stone-600">
+          <li>• See <a href="https://americanfactbook.org/spending/rankings/defense-contractors-by-obligations" className="text-blue-700 underline hover:text-blue-900">the largest defense contractors by federal obligations, from USAspending</a>.</li>
           <li>• USAspending.gov — federal contract award data (primary source)</li>
           <li>• Federal Procurement Data System (FPDS) — contract details</li>
           <li>• Government Accountability Office (GAO) — defense contracting oversight reports</li>
