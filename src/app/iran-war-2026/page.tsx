@@ -7,9 +7,9 @@ import BackToTop from '@/components/BackToTop'
 import IranWarDashboard from '@/components/IranWarDashboard'
 
 export const metadata: Metadata = {
-  title: 'Iran War 2026 — Day 283, $155B+, F-16 Down Near Hormuz, Hezbollah Rejects Disarmament | WarCosts',
+  title: 'Iran War 2026 — Day 284, $155B+, War Ongoing, No Ceasefire | WarCosts',
   description:
-    'Complete record of the 2026 Iran war (Operation Epic Fury). 283 days — F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded, 81 aircraft lost. $48B+ military, $155B+ total. ~9,500+ killed. No congressional vote.',
+    'Complete record of the 2026 Iran war (Operation Epic Fury). 284 days — F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded, 81 aircraft lost. $48B+ military, $155B+ total. ~9,500+ killed. No congressional vote. MOU signed Jun 19 but collapsed Jul 8.',
   alternates: { canonical: 'https://www.warcosts.org/iran-war-2026' },
   keywords: [
     'Iran war 2026',
@@ -22,8 +22,8 @@ export const metadata: Metadata = {
     'Iran war live',
   ],
   openGraph: {
-    title: 'Iran War 2026 — Day 283, $155B+, F-16 Down Near Hormuz, Hezbollah Rejects Disarmament | WarCosts',
-    description: 'Complete record of the 2026 Iran war. 283 days. F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded. $155B+ total cost.',
+    title: 'Iran War 2026 — Day 284, $155B+, War Ongoing, No Ceasefire | WarCosts',
+    description: 'Complete record of the 2026 Iran war. 284 days. War ongoing. MOU signed Jun 19 but collapsed Jul 8. Iran submitted new ceasefire draft Dec 6. 23 US KIA, 867 wounded. $155B+ total cost.',
     url: 'https://www.warcosts.org/iran-war-2026',
     type: 'article',
   },
@@ -36,7 +36,7 @@ const jsonLd = {
   description: 'Live dashboard tracking the US war on Iran. Cost, casualties, timeline, and analysis.',
   url: 'https://www.warcosts.org/iran-war-2026',
   datePublished: '2026-02-28',
-  dateModified: '2026-12-07',
+  dateModified: '2026-12-08',
   publisher: { '@type': 'Organization', name: 'WarCosts', url: 'https://www.warcosts.org' },
 }
 
@@ -196,8 +196,8 @@ export default function IranWar2026Page() {
         <Breadcrumbs items={[{ label: 'Conflicts', href: '/conflicts' }, { label: 'Iran War 2026' }]} />
 
         <div className="flex items-center gap-3 mb-4">
-          <span className="text-xs px-2 py-1 rounded-full bg-red-700 text-white font-semibold animate-pulse">⚠️ RENEWED HOSTILITIES — SEP 1 ESCALATION — OIL $97 — DAY 192</span>
-          <span className="text-stone-500 text-sm">Last updated: September 7, 2026</span>
+          <span className="text-xs px-2 py-1 rounded-full bg-red-700 text-white font-semibold animate-pulse">⚠️ WAR ONGOING — NO CEASEFIRE — MOU COLLAPSED JUL 8 — DAY 284</span>
+          <span className="text-stone-500 text-sm">Last updated: December 8, 2026</span>
         </div>
 
         <h1 className="font-[family-name:var(--font-heading)] text-4xl md:text-5xl font-bold text-white mb-4">
@@ -207,11 +207,11 @@ export default function IranWar2026Page() {
         <p className="text-lg text-stone-300 max-w-3xl mb-2">
           On February 28, 2026, the United States launched <strong className="text-red-400">Operation Epic Fury</strong> —
           a massive air campaign against Iran conducted without congressional authorization. A peace deal (MOU)
-          was signed June 19, 2026 — but collapsed by July 8 with renewed hostilities. By Day 192: renewed hostilities
-          after Sep 1 escalation — Kuhestak wedding strike kills 74, US strikes Larak Island, 3 tankers hit Sep 5.
-          18 US KIA, 790+ wounded. Hormuz effectively closed (~6-10 ships/day).
-          Brent $97/bbl. Diesel $5.85/gal record. The cost: <strong className="text-red-400">$115 billion+</strong> (independent estimate),
-          ~9,000+ killed across all sides, 4,324+ killed in Lebanon, and
+          was signed June 19, 2026 but collapsed when Trump declared it &ldquo;over&rdquo; on July 8. Fighting resumed and continues as of December 2026.
+          Iran submitted a new ceasefire draft Dec 6 via Pakistan/Qatar.
+          23 US KIA, 867 wounded. Hormuz still disrupted.
+          Brent ~$92/bbl. The cost: <strong className="text-red-400">$155 billion+</strong> (independent estimate),
+          ~9,500+ killed across all sides, 4,390+ killed in Lebanon, and
           the worst global energy crisis since 1973.
         </p>
 

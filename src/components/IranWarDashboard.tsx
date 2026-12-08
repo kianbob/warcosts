@@ -38,12 +38,12 @@ export default function IranWarDashboard() {
 
   return (
     <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-3 my-6">
-      <StatCard label="War Duration" value="283 Days" sub="Feb 28, 2026 – ongoing. F-16 down near Hormuz — pilot rescued by drone boat. UN: war a 'miscalculation.' Pezeshkian: 'ready for dialogue.' Hezbollah rejects disarmament. 81 aircraft lost/damaged." />
+      <StatCard label="War Duration" value="284 Days" sub="Feb 28, 2026 – ongoing. Iran submits new ceasefire draft Dec 6 via Pakistan/Qatar. No ceasefire in force. MOU signed Jun 19 but collapsed Jul 8. 81 aircraft lost/damaged." />
       <StatCard label="Total Cost" value="$155B+ total" sub="$48.3B direct military (Pentagon Nov 19) | $155B+ total (independent est.) | Blockade alone: $32.5M/day (Warren/Navy)" />
       <StatCard label="Status" value="⚠️ ACTIVE COMBAT" sub="3 carriers deployed. F-16 down near Hormuz. Hezbollah rejects disarmament. Tanker attacks continue off UAE. Below-threshold escalation spiral." />
       <StatCard label="Total Killed" value="~9,500+" sub="Across all sides — Iran, Lebanon, US, Israel, Gulf states" />
       <StatCard label="Iranian Deaths" value="3,684+" sub="HRANA — Iran govt: 3,528 — IDF estimate: 6,000 — 27,000-33,000+ wounded" />
-      <StatCard label="US Troops" value="23 KIA" sub="867 wounded (CENTCOM). 81 aircraft lost or damaged. 26 bases hit across 8 countries. F-16 down near Hormuz Dec 5." />
+      <StatCard label="US Troops" value="23 KIA" sub="867 wounded (Boston Report Dec 4). 81 aircraft lost or damaged. 26 bases hit across 8 countries. F-16 down near Hormuz Dec 5." />
       <StatCard label="Oil Impact" value="~$92-94/bbl" sub="Brent crude — continuing decline from $115 Oct peak. Demand destruction outpacing supply fears. IRGC claims 5 tankers exploded in Hormuz (unconfirmed)." />
       <StatCard label="Lebanon" value="4,390+ killed" sub="12,407 wounded. Hezbollah formally REJECTS disarmament. Protests/clashes in Beirut — road to airport blocked. UN accuses Israel of war crimes." />
     </div>

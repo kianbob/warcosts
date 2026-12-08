@@ -9,10 +9,10 @@ import FaqJsonLd from '@/components/FaqJsonLd'
 
 export const metadata: Metadata = {
   title: 'Iran 2026: The War Nobody Asked For',
-  description: 'Day 283: F-16 down near Hormuz — Pezeshkian: "ready for dialogue" — Hezbollah rejects disarmament — UN: war a "miscalculation" — 23 US KIA, 867 wounded, 81 aircraft lost — ~9,500+ killed — $48B+ military, $155B+ total — 283 days, no congressional vote.',
+  description: 'Day 284: War ongoing — No ceasefire in force — MOU signed Jun 19 collapsed Jul 8 — Iran new ceasefire draft Dec 6 — 23 US KIA, 867 wounded, 81 aircraft lost — ~9,500+ killed — $48B+ military, $155B+ total — 284 days, no congressional vote.',
   openGraph: {
     title: 'Whose War Is This? The Iran Conflict Nobody Asked For',
-    description: 'Day 283: F-16 down near Hormuz — Pezeshkian: "ready for dialogue" — Hezbollah rejects disarmament — UN: war a "miscalculation" — 23 US KIA, 867 wounded, 81 aircraft lost — ~9,500+ killed — $48B+ military, $155B+ total — 283 days, no congressional vote.',
+    description: 'Day 284: War ongoing — No ceasefire in force — MOU signed Jun 19 collapsed Jul 8 — Iran new ceasefire draft Dec 6 — 23 US KIA, 867 wounded, 81 aircraft lost — ~9,500+ killed — $48B+ military, $155B+ total — 284 days, no congressional vote.',
     url: 'https://www.warcosts.org/analysis/iran-2026',
   },
 }

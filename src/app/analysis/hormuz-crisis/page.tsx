@@ -8,7 +8,7 @@ import ArticleSchema from '@/components/ArticleSchema'
 
 export const metadata: Metadata = {
   title: 'Strait of Hormuz: One Waterway, Global Crisis',
-  description: '20% of global oil flows through a 21-mile strait. Iran closed it during the 2026 war. US F-16 goes down near Hormuz Dec 5. IRGC claims 5 tankers exploded. Oman\'s Musandam becomes front line in shipping war. Brent ~$92-94/bbl. Day 283.',
+  description: '20% of global oil flows through a 21-mile strait. Iran closed it during the 2026 war. Day 284. No ceasefire in force. MOU collapsed Jul 8. Hormuz still disrupted. 23 US KIA, 867 wounded. $48B+ military, $155B+ total. Brent ~$92/bbl.',
   openGraph: {
     title: 'The Strait of Hormuz: How One Waterway Could Crash the Global Economy',
     description: '21 miles wide. 20% of world oil. 20% of world LNG. Iran closed it. There is no detour.',

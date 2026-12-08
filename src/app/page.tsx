@@ -11,7 +11,7 @@ import IranWarBanner from '@/components/IranWarBanner'
 
 export const metadata: Metadata = {
   title: 'US Military Spending & Cost of War Tracker | WarCosts',
-  description: 'Track $11.3 trillion spent on 469 US military interventions. Iran War 2026: Day 283 — F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded, 81 aircraft lost, ~9,500+ killed. $48B+ military, $155B+ total. 283 days, no congressional vote.',
+  description: 'Track $11.3 trillion spent on 469 US military interventions. Iran War 2026: Day 284 — F-16 down near Hormuz. Pezeshkian: ready for dialogue. Hezbollah rejects disarmament. UN: war a miscalculation. 23 US KIA, 867 wounded, 81 aircraft lost, ~9,500+ killed. $48B+ military, $155B+ total. 284 days, no congressional vote.',
   openGraph: {
     title: 'US War Cost Tracker - $11.3 Trillion Spent on 469 Military Interventions',
     description: 'The US spends $28,095/second on defense. 229 years at war out of 249. Track every dollar, every life, every conflict with free interactive data.',
@@ -27,8 +27,8 @@ export const metadata: Metadata = {
 }
 
 const IRAN_BREAKING = {
-  day: 283,
-  headline: '⚠️ Day 283 - F-16 DOWN NEAR HORMUZ — UN: war a "miscalculation" — Pezeshkian: "ready for dialogue" — Hezbollah REJECTS disarmament — 81 aircraft lost — Oil drops to $92 — $48B+ military, $155B+ total - 23 US KIA, 867 wounded - ~9,500+ killed - 283 DAYS, NO CONGRESSIONAL VOTE',
+  day: 284,
+  headline: '⚠️ Day 284 - WAR ONGOING — UN: war a "miscalculation" — Pezeshkian: "ready for dialogue" — Hezbollah REJECTS disarmament — 81 aircraft lost — Oil drops to $92 — $48B+ military, $155B+ total - 23 US KIA, 867 wounded - ~9,500+ killed - 284 DAYS, NO CONGRESSIONAL VOTE',
   stats: [
     { value: '$155B+', label: 'Total Cost (independent)' },
     { value: '23 KIA', label: 'US Deaths (867 wounded)' },
@@ -239,7 +239,7 @@ export default function HomePage() {
             own reports. For a detailed breakdown of Department of Defense spending, see{' '}
             <a href="https://americanfactbook.org/spending/agency/department-of-defense" className="text-stone-300 underline hover:text-white">American Factbook&apos;s DOD spending data</a>.
           </p>
-          <p className="text-stone-600 text-xs mb-12">Last updated: October 5, 2026</p>
+          <p className="text-stone-600 text-xs mb-12">Last updated: December 8, 2026</p>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto mb-8">
             <div>
